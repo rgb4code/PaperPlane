@@ -1,4 +1,4 @@
-class MyStack<T>{
+public class MyStack<T>{
     
     // declare some data for class Stack
     int maxSize;    // must know max size of stack
