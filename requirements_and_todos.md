@@ -58,7 +58,7 @@ Menu should have these: locations/routes, check in, view, assign flight, route b
 
 ## Requirements assessment
 
-Member 1:
+Member 1 (Myat):
 - [ ] MyLinkedList, MyQueue, Passenger, Baggage.
 - [ ] check in, view passengers and baggage, search passenger, remove passenger.
 
@@ -70,7 +70,7 @@ Member 3 (muinul):
 - [ ] TerminalLocation, Edge, AirportGraph.
 - [ ] add location/route, display graph, route baggage with shortest path.
 
-Member 4:
+Member 4 (olly):
 - [ ] OperationRecord and undo logic.
 - [ ] Main menu with input validation.
 

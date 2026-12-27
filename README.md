@@ -30,8 +30,18 @@ Simulates airport ground ops. Passengers check in their bags, flights wait for a
 
 ## How to run
 
-TODO
+All Java source files go in `src/`.
+
+    cd src
+    javac *.java
+    java Main
+
+Needs Java 17 or newer.
 
 ## Team
 
-TODO
+- Member 1 — MYAT MOE HTUT (25089914) — LinkedList, Queue, check-in
+- Member 2 — HIROSHI AL GHIFARI (25076707) — Priority queue, Stack, flights
+- Member 3 — MD MUINUL ISLAM (22111481) — Graph, Dijkstra, routing
+- Member 4 — MUHAMMAD AULIA FIKRI (25077948) — Undo stack, console menu
+- Member 5 — ALMONZER FADL (25089712) — enhancements, testing, slides
