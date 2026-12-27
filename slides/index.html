@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PaperPlane — Slides</title>
+
+  <link rel="stylesheet" href="slides.css">
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+  <main class="viewer">
+
+    <div class="stage">
+      <iframe id="slide-frame" class="slide-frame" src="slide-01.html" title="Slide"></iframe>
+      <img id="plane" class="plane" src="../assets/paperplane-only-transparent.png" alt="">
+    </div>
+
+    <nav class="controls">
+      <button id="prev" class="btn icon-btn" aria-label="Previous slide" title="Previous">
+        <img src="../assets/paperplane-only-transparent.png" alt="">
+      </button>
+      <span id="counter" class="counter">01 / 10</span>
+      <div class="progress"><div id="progress-bar" class="progress-bar"></div></div>
+      <button id="next" class="btn icon-btn" aria-label="Next slide" title="Next">
+        <img src="../assets/paperplane-only-transparent.png" alt="">
+      </button>
+      <button id="fullscreen" class="btn icon-btn" aria-label="Fullscreen" title="Fullscreen">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/>
+        </svg>
+      </button>
+    </nav>
+
+  </main>
+
+  <script src="slides.js"></script>
+</body>
+</html>

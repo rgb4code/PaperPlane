@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slide 05 — Graph and Dijkstra</title>
+  <link rel="stylesheet" href="slides.css">
+</head>
+<body class="slide">
+
+  <p class="eyebrow">Member 3 · Graph &amp; shortest path</p>
+  <h2>Adjacency list + Dijkstra</h2>
+
+  <div class="row">
+    <div class="col">
+      <ul class="bullets">
+        <li>Graph stored as <span class="mono">HashMap&lt;String, List&lt;Edge&gt;&gt;</span>.</li>
+        <li>Each Edge has a neighbour + travel time.</li>
+        <li>Dijkstra finds the cheapest path from baggage hall to the gate.</li>
+        <li>Shows the path and total travel time.</li>
+      </ul>
+      <div class="chips mt">
+        <span class="chip">HashMap lookup O(1) avg</span>
+        <span class="chip amber">Dijkstra scan O(V^2)</span>
+      </div>
+    </div>
+
+    <div class="col shot">
+      screenshot placeholder<br>route baggage / shortest path
+    </div>
+  </div>
+
+  <footer class="footer">
+    <span>Walk the graph step by step, pick the smallest total time.</span>
+    <span>05</span>
+  </footer>
+
+</body>
+</html>

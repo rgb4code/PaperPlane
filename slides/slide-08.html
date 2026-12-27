@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slide 08 — Explanation Points</title>
+  <link rel="stylesheet" href="slides.css">
+</head>
+<body class="slide">
+
+  <p class="eyebrow">Explain it simple</p>
+  <h2>Four things we must explain</h2>
+
+  <div class="grid grid-2">
+    <div class="card">
+      <p class="label">01</p>
+      <h3>How the graph is stored</h3>
+      <p>HashMap of location name to a list of edges. Each edge keeps neighbour and travel time.</p>
+    </div>
+    <div class="card">
+      <p class="label">02</p>
+      <h3>How shortest path works</h3>
+      <p>Dijkstra: start at zero, always expand the cheapest unvisited node, relax its neighbours, record the best path.</p>
+    </div>
+    <div class="card">
+      <p class="label">03</p>
+      <h3>Why each structure fits</h3>
+      <p>Queue = fair first-come baggage. Stack = top bag loads/unloads. Priority queue = urgent flights first.</p>
+    </div>
+    <div class="card">
+      <p class="label">04</p>
+      <h3>Time complexity</h3>
+      <p>Dijkstra O(V^2) scan in our simple version. HashMap average lookup O(1).</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <span>We understand the concepts, not just how to run the code.</span>
+    <span>08</span>
+  </footer>
+
+</body>
+</html>
