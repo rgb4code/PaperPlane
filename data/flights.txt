@@ -1,0 +1,3 @@
+MH1234|Tokyo|10:30|1|Gate A3|Waiting
+AK5678|Seoul|11:00|2|Gate B1|Waiting
+SQ9012|Singapore|11:15|2|Gate A7|Waiting

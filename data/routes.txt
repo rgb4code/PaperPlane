@@ -1,0 +1,7 @@
+Baggage Hall|Security|2
+Security|Gate A3|5
+Security|Gate B1|3
+Security|Gate A7|6
+Baggage Hall|Check-in A|3
+Baggage Hall|Check-in B|3
+Gate A3|Gate B1|4

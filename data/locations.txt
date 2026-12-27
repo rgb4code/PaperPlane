@@ -1,0 +1,7 @@
+Check-in A|Counter
+Check-in B|Counter
+Baggage Hall|Hall
+Security|Security
+Gate A3|Gate
+Gate B1|Gate
+Gate A7|Gate
