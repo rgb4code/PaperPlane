@@ -3,47 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Slide 09 — Requirement Checklist</title>
+  <title>Slide 09 — Explanation Points</title>
   <link rel="stylesheet" href="slides.css">
 </head>
 <body class="slide">
 
-  <p class="eyebrow">Requirement checklist</p>
-  <h2>All requirements met</h2>
+  <p class="eyebrow">Explain it simple</p>
+  <h2>Four things we must explain</h2>
 
-  <div class="row">
-    <div class="col">
-      <ul class="checklist">
-        <li>4.1 locations &amp; routes</li>
-        <li>4.2 check in passenger</li>
-        <li>4.3 view data</li>
-        <li>4.4 assign next flight</li>
-        <li>4.5 route baggage to gate</li>
-      </ul>
+  <div class="grid grid-2">
+    <div class="card">
+      <p class="label">01</p>
+      <h3>How the graph is stored</h3>
+      <p>HashMap of location name to a list of edges. Each edge keeps neighbour and travel time.</p>
     </div>
-
-    <div class="col">
-      <ul class="checklist">
-        <li>4.6 load baggage (stack)</li>
-        <li>4.7 depart flight</li>
-        <li>4.8 cancel / remove</li>
-        <li>4.9 undo last operation</li>
-        <li>4.10 search passenger / flight</li>
-      </ul>
+    <div class="card">
+      <p class="label">02</p>
+      <h3>How shortest path works</h3>
+      <p>Dijkstra: start at zero, always expand the cheapest unvisited node, relax its neighbours, record the best path.</p>
     </div>
-  </div>
-
-  <div class="chips mt">
-    <span class="chip green">LinkedList</span>
-    <span class="chip green">Queue</span>
-    <span class="chip green">Stack ×2</span>
-    <span class="chip green">Priority Queue</span>
-    <span class="chip green">HashMap</span>
-    <span class="chip green">Graph + Dijkstra</span>
+    <div class="card">
+      <p class="label">03</p>
+      <h3>Why each structure fits</h3>
+      <p>Queue = fair first-come baggage. Stack = top bag loads/unloads. Priority queue = urgent flights first.</p>
+    </div>
+    <div class="card">
+      <p class="label">04</p>
+      <h3>Time complexity</h3>
+      <p>Dijkstra O(V^2) scan in our simple version. HashMap average lookup O(1).</p>
+    </div>
   </div>
 
   <footer class="footer">
-    <span>All 10 functional requirements and all custom structures complete.</span>
+    <span>We understand the concepts, not just how to run the code.</span>
     <span>09</span>
   </footer>
 

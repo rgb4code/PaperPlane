@@ -9,10 +9,12 @@ const SLIDES = [
   "slide-08.html",
   "slide-09.html",
   "slide-10.html",
+  "slide-11.html",
 ];
 
 const SPOTS = [
   { mode: "roam", center: { x: 72, y: 42 }, rx: 16, ry: 21, speed: 0.38 },
+  { mode: "rest", x: 84, y: 18.2, onBorder: true },
   { mode: "rest", x: 84, y: 18.2, onBorder: true },
   { mode: "rest", x: 84, y: 18.2, onBorder: true },
   { mode: "rest", x: 84, y: 18.2, onBorder: true },

@@ -3,35 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Slide 03 — Check-in and Queue</title>
+  <title>Slide 03 — Overview</title>
   <link rel="stylesheet" href="slides.css">
 </head>
 <body class="slide">
 
-  <p class="eyebrow">Member 1 · Check-in &amp; FIFO</p>
-  <h2>LinkedList + Queue</h2>
+  <p class="eyebrow">The system</p>
+  <h2>One airport, five structures working together</h2>
 
   <div class="row">
     <div class="col">
+      <h3>What it does</h3>
       <ul class="bullets">
-        <li>Custom generic <span class="mono">LinkedList&lt;E&gt;</span> built from scratch.</li>
-        <li>No Java built-in LinkedList or ArrayDeque as backbone.</li>
-        <li>Queue is built on top of our linked list.</li>
-        <li>Check-in creates the passenger and tags each bag with flight + gate.</li>
+        <li>Passengers check in and drop bags at a counter.</li>
+        <li>Flights wait for a departure slot.</li>
+        <li>Bags are routed across the terminal to the right gate.</li>
+        <li>Bags are loaded onto the aircraft and the flight departs.</li>
       </ul>
-      <div class="chips mt">
-        <span class="chip">FIFO</span>
-        <span class="chip amber">first bag in, first bag out</span>
-      </div>
     </div>
 
-    <div class="col shot">
-      screenshot placeholder<br>check-in + view passengers
+    <div class="col card">
+      <p class="label">Structure map</p>
+      <ul class="bullets">
+        <li><span class="mono">Queue</span> — waiting baggage, FIFO</li>
+        <li><span class="mono">Stack</span> — aircraft hold and undo, LIFO</li>
+        <li><span class="mono">Priority Queue</span> — flight dispatch order</li>
+        <li><span class="mono">HashMap</span> — fast lookup by id / number / name</li>
+        <li><span class="mono">Graph</span> — terminal routes + shortest path</li>
+      </ul>
     </div>
   </div>
 
   <footer class="footer">
-    <span>Why Queue: first bag checked in is the first bag routed.</span>
+    <span>PaperPlane</span>
     <span>03</span>
   </footer>
 

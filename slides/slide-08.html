@@ -3,39 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Slide 08 — Explanation Points</title>
+  <title>Slide 08 — Enhancements</title>
   <link rel="stylesheet" href="slides.css">
 </head>
 <body class="slide">
 
-  <p class="eyebrow">Explain it simple</p>
-  <h2>Four things we must explain</h2>
+  <p class="eyebrow">Member 5 · Enhancements</p>
+  <h2>File I/O, auto dispatch, statistics</h2>
 
-  <div class="grid grid-2">
-    <div class="card">
-      <p class="label">01</p>
-      <h3>How the graph is stored</h3>
-      <p>HashMap of location name to a list of edges. Each edge keeps neighbour and travel time.</p>
+  <div class="row">
+    <div class="col grid grid-3">
+      <div class="card">
+        <p class="label">Persistence</p>
+        <h3>Save / Load</h3>
+        <p>Locations, routes, flights, passengers and baggage saved to .txt files.</p>
+      </div>
+      <div class="card">
+        <p class="label">Automation</p>
+        <h3>Auto Dispatch</h3>
+        <p>Dispatches, routes, loads and departs all waiting flights in priority order.</p>
+      </div>
+      <div class="card">
+        <p class="label">Insights</p>
+        <h3>Statistics</h3>
+        <p>Flights, passengers, delivered bags and kg, average routing time, busiest gate.</p>
+      </div>
     </div>
-    <div class="card">
-      <p class="label">02</p>
-      <h3>How shortest path works</h3>
-      <p>Dijkstra: start at zero, always expand the cheapest unvisited node, relax its neighbours, record the best path.</p>
+  </div>
+
+  <div class="mock compact mt">
+    <div class="mock-bar">
+      <div class="mock-dots"><span></span><span></span><span></span></div>
+      PaperPlane Console · Enhancements
     </div>
-    <div class="card">
-      <p class="label">03</p>
-      <h3>Why each structure fits</h3>
-      <p>Queue = fair first-come baggage. Stack = top bag loads/unloads. Priority queue = urgent flights first.</p>
-    </div>
-    <div class="card">
-      <p class="label">04</p>
-      <h3>Time complexity</h3>
-      <p>Dijkstra O(V^2) scan in our simple version. HashMap average lookup O(1).</p>
+    <div class="mock-body">
+      <div class="mock-line"><span class="mock-teal">&gt;</span> save → data/ locations.txt routes.txt flights.txt passengers.txt baggage.txt</div>
+      <div class="mock-line"><span class="mock-teal">&gt;</span> auto-dispatch → MH1234 routed 2 bags, loaded, departed · AK5678 routed 1 bag, loaded, departed</div>
+      <div class="mock-line"><span class="mock-teal">&gt;</span> stats → 8 locations · 3 flights (1 urgent) · 2 departed · 3 bags (34.5 kg) · avg 6.5 min · busiest gate A3</div>
     </div>
   </div>
 
   <footer class="footer">
-    <span>We understand the concepts, not just how to run the code.</span>
+    <span>Optional enhancements from the project brief.</span>
     <span>08</span>
   </footer>
 

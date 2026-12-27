@@ -3,35 +3,51 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Slide 04 — Priority and Stack</title>
+  <title>Slide 04 — Check-in and Queue</title>
   <link rel="stylesheet" href="slides.css">
 </head>
 <body class="slide">
 
-  <p class="eyebrow">Member 2 · Priority &amp; LIFO</p>
-  <h2>Priority Queue + Stack</h2>
+  <p class="eyebrow">Member 1 · Check-in &amp; FIFO</p>
+  <h2>LinkedList + Queue</h2>
 
   <div class="row">
     <div class="col">
       <ul class="bullets">
-        <li>Priority 1 (urgent) before priority 2 (normal).</li>
-        <li>Same priority: earlier departure time first.</li>
-        <li>Aircraft hold is a stack: last bag loaded is first bag unloaded.</li>
-        <li>Unload last bag pops the top of the stack.</li>
+        <li>Custom generic <span class="mono">LinkedList&lt;E&gt;</span> built from scratch.</li>
+        <li>No Java built-in LinkedList or ArrayDeque as backbone.</li>
+        <li>Queue is built on top of our linked list.</li>
+        <li>Check-in creates the passenger and tags each bag with flight + gate.</li>
       </ul>
       <div class="chips mt">
-        <span class="chip amber">urgent first</span>
-        <span class="chip">LIFO hold</span>
+        <span class="chip">FIFO</span>
+        <span class="chip amber">first bag in, first bag out</span>
       </div>
     </div>
 
-    <div class="col shot">
-      screenshot placeholder<br>assign flight + load aircraft
+    <div class="col">
+      <div class="mock">
+        <div class="mock-bar">
+          <div class="mock-dots"><span></span><span></span><span></span></div>
+          PaperPlane Console · Check-in
+        </div>
+        <div class="mock-body">
+          <div class="mock-line"><span class="mock-teal">&gt;</span> check-in passenger</div>
+          <div class="mock-line">Passenger ID : PAX-001</div>
+          <div class="mock-line">Name         : AISYAH</div>
+          <div class="mock-line">Flight       : MH1234</div>
+          <div class="mock-line">Bags         : 2</div>
+          <div class="mock-line mock-green">+ Bag B-101 tagged → MH1234 / Gate A3</div>
+          <div class="mock-line mock-green">+ Bag B-102 tagged → MH1234 / Gate A3</div>
+          <div class="mock-title">Waiting baggage queue (FIFO)</div>
+          <div class="mock-line"><span class="mock-amber">[ B-101 ] → [ B-102 ]</span></div>
+        </div>
+      </div>
     </div>
   </div>
 
   <footer class="footer">
-    <span>Why Stack: last bag loaded into the hold comes out first.</span>
+    <span>Why Queue: first bag checked in is the first bag routed.</span>
     <span>04</span>
   </footer>
 
