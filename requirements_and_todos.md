@@ -7,7 +7,7 @@ Smart Airport Baggage & Flight Dispatch System.
 - Passenger: unique id, name, flight number, bag count, check-in time or order.
 - Flight: unique flight number, destination, departure time, priority (1 urgent, 2 normal), departure gate, status (Waiting, Boarding, Departed, Cancelled).
 - Baggage: unique id, owner passenger id, flight number, destination gate, weight in kg (optional), status (Waiting, Loaded, Delivered).
-- Terminal graph: locations are nodes, routes are edges, each edge has a travel time.
+- Terminal graph: locations are nodes (counters, security, baggage hall, gates), routes are edges, each edge has a travel time.
 
 ## Must use data structures
 
@@ -41,6 +41,13 @@ Menu should have these: locations/routes, check in, view, assign flight, route b
 - how shortest path works step by step.
 - why queue, stack and priority queue fit their tasks.
 - time complexity at a simple level.
+- slides/video should show we actually understand the data structures, even with AI tools around.
+
+## Rubric (marks)
+
+- data structure mastery 20%.
+- fulfilment of requirements 25% (traversing/searching 10, editing ops 10, correctness 5).
+- slides + 5 min video 5%.
 
 ## Not required but gonna do if there is time
 
@@ -67,8 +74,16 @@ Member 4:
 - [ ] OperationRecord and undo logic.
 - [ ] Main menu with input validation.
 
+Me (member 5, optional but doing):
+- [ ] FileHelper.java: save/load locations, routes, flights, passengers, baggage to piped .txt files.
+- [ ] loadSampleData(): preload graph, 3 flights, 4 passengers.
+- [ ] runAutomaticDispatch(): dispatch, route, load, depart all waiting flights in priority order.
+- [ ] displayStatistics(): locations, urgent vs normal flights, departed flights/passengers, bags and kg delivered, average routing time, busiest gate.
+
 ## Todos
 
+- [ ] write FileHelper save/load.
+- [ ] write loadSampleData, runAutomaticDispatch, displayStatistics.
 - [ ] merge branches in order and fix integration issues.
 - [ ] test every feature 4.1-4.10.
 - [ ] test edge cases: gate occupied, duplicate id, undo restoring FIFO, empty queue/stack.
